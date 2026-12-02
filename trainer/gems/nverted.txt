@@ -1,0 +1,126 @@
+# Crash 4 - N.Verted Hidden Gems by FluffyCobra - https://steamcommunity.com/sharedfiles/filedetails/?id=2880721747
+# Generated from the guide page. Text and pictures by FluffyCobra, used with permission.
+guide	Crash 4 - N.Verted Hidden Gems
+author	FluffyCobra
+url	https://steamcommunity.com/sharedfiles/filedetails/?id=2880721747
+dates	28 Oct, 2022 @ 12:50am / 28 Oct, 2022 @ 12:51am
+level	1-1	Rude Awakening	N. Sanity Island
+img	nverted/1-1_1.jpg
+text	At the start of the level. Head down to the shoreline and then go right past to find it
+level	1-2	N.Sanity Peak	N. Sanity Island
+img	nverted/1-2_1.jpg
+text	In the same area as the normal one: during the Guardian chase.\nWhen you get to the second Checkpoint Box of the chase, you'll need to jump onto a rope. Climb up to the top of the rope and you'll collect the Gem as you swing.
+level	2-1	A Real Grind	The Hazardous Wastes
+img	nverted/2-1_1.jpg
+text	In the first side-scrolling section, in an oil drum platform you can phase in and out with Lani-Loli. Hidden above it is a Box. Jump onto the oil drum, then do a Crouching Double Jump to get above the box, before phasing the box in with Lani-Loli. You'll then bounce off the box and get the Hidden Gem.
+level	2-2	Crash Compactor	The Hazardous Wastes
+img	nverted/2-2_1.jpg
+text	At the end of the level. At a certain point you'll use an Arrow Box to bounce up and through a platform you'll then phase in with Lani-Loli so you can land on it.\n\nTo your right will be an intangible wall with some intangible platforms beyond it. Use a Sliding Double Jump through the wall, then Flip the platforms in once you're through the wall. Now head upwards and you'll find a Golden Bumpa Box at the top, with the Hidden Gem above it.
+level	2-3	Hit the Road	The Hazardous Wastes
+img	nverted/2-3_1.jpg
+text	Located just after the Bonus Round platform.\nGo around a cover and over a grate to spot the first Chop Shop brute of the level. On the other side, Slide under the grate, where the Gem is.
+level	2-3B	Truck Stopped	The Hazardous Wastes
+img	nverted/2-3B_1.jpg
+text	Found by getting to the top of the tall metal structure with a Golden Bumpa Box on top. The Gem is on the far side of the structure.
+level	3-1	Booty Calls	Salty Wharf
+img	nverted/3-1_1.jpg
+text	Located in the pirate town, after the timeline event. Head down the right path and get onto the raft platform.\nOn your right is a jetty with some boxes on it, the Hidden Gem is located behind the boxes.
+level	3-1B	Thar He Blows!	Salty Wharf
+img	nverted/3-1B_1.jpg
+text	Found after taking control of Crash to continue the Booty Calls portion of the level. Check behind the left-hand pillar of the gate that Dingodile blew up to find it.
+level	3-2	Hook, Line, and Sinker	Salty Wharf
+img	nverted/3-2_1.jpg
+text	Found just after the third Checkpoint. There will be two cannons with a cutlery grate between them, then a short drop, two Sword Lizards, and then two more cannons with the Hidden Gem above. Bounce off Sword Lizards when it's as far left as possible, then Double Jump left to grab the Hidden Gem.
+tip	JaredX7	You can also reach the gem where you're standing in the screenshot.
+level	3-3	Jetboard Jetty	Salty Wharf
+img	nverted/3-3_1.jpg
+text	Found after the long platforming section where you use Lani-Loli. When you drop down onto the dock with the final Jetboard, make a U-Turn to the left to find the Gem hidden by the wall of the stone walkway.
+level	4-1	Give It a Spin	Tranquility Falls
+img	nverted/4-1_1.jpg
+text	Located at the Timeline Event where the door opens up.\nPick up 'Akano, then go back and Dark Double Jump to the right to pick up the N.Verted Hidden Gem hiding behind a banner.
+tip	JaredX7	You can reach the Gem without Akano. You can slide & then double jump.
+level	4-1B	Potion Commotion	Tranquility Falls
+img	nverted/4-1B_1.jpg
+text	When you rejoin the Crash / Coco portion of the level, jump off the left edge and Belly Flop to fall down the vent's updraft. Backtrack a bit through the old Give It a Spin section and you'll see the Gem atop a high wall. Use a Sliding Double Jump to reach it!
+level	4-2	Draggin' On	Tranquility Falls
+img	nverted/4-2_1.jpg
+img	nverted/4-2_2.jpg
+text	Found after the spot where you have to face two Stone Lions.\nDark Spin up the side of the tower where the Dragon is, then when you're at the top, glide as far right as possible to get this Gem near the right-hand lantern.
+tip	JaredX7	Make sure you kiss/go up against the wall. Otherwise you may hit an invisible wall when attempting to traverse to the Gem.
+level	4-3	Off-Balance	Tranquility Falls
+img	nverted/4-3_1.jpg
+text	Located after the first Lani-Loli section. After it you'll run across a broken wooden bridge guarded by two Stone Dragons.\nThe Hidden Gem is under the section of the bridge guarded by the second Dragon.
+level	5-1	Off Beat	Mosquito Marsh
+img	nverted/5-1_1.jpg
+text	When you get the Checkpoint 3, check between the dumpster and the wooden Arrow Box to get it.
+level	5-2	Home Cookin'	Mosquito Marsh
+img	nverted/5-2_1.jpg
+text	Found at the end of the level.\nAfter you destroy the utensils in the giant wumpa cauldron, you'll then go right and glide onto a slanted conveyor belt.\nFrom here, glide into the background to land on a bridge, then go left to grab this Gem at the end!
+level	5-3	Run It Bayou	Mosquito Marsh
+img	nverted/5-3_1.jpg
+text	Found at the start of the level.\nWhen you get to the Jetboard, ignore it and instead do a Sliding Double Jump to reach the small stone dock. Get on top of the awning, then Double Jump back to land on a high wooden balcony with the Gem on it.
+level	5-3B	No Dillo Dallying	Mosquito Marsh
+img	nverted/5-3B_1.jpg
+text	Found when you take control of Crash for the Run it Bayou portion.\nUse a Sliding Double Jump to jump off the dock towards the camera and land on an elevated platform circled by mines.
+level	6-1	Snow Way Out	The 11th Dimension
+img	nverted/6-1_1.jpg
+text	Located in the first ice flow section.\nHidden waterfall cave at the end of the section, directly across from the next Checkpoint.
+level	6-1B	Ship Happens	The 11th Dimension
+img	nverted/6-1B_1.jpg
+text	Located early into Crash's section of the level.\nAt the end of first ice platform, you can jump right to a stone pier with a tall stack of boxes on it, with an Arrow Box on top. Bounce high off the Arrow Box to get the Hidden Gem.
+level	6-2	Stay Frosty	The 11th Dimension
+img	nverted/6-2_1.jpg
+text	Found in the grind rail section.\nAfter the "slamming door" ring where you need to use Kupuna-Wa to pass through, you'll encounter a second ring with icicles on it.\nJump through the ring, then immediately drop under the rail to get the Hidden Gem.
+level	6-3	Bears Repeating	The 11th Dimension
+img	nverted/6-3_1.jpg
+text	Found early in the side-scrolling section of the level.\nBounce on the Arrow Box to get onto the next pair of platforms and get onto the right-hand one.\nUse a Sliding Double Jump to get onto it, then do another one to the left to get the Hidden Gem.
+level	6-3B	Building Bridges	The 11th Dimension
+img	nverted/6-3B_1.jpg
+text	Found during the Polar-riding section.\nWhen Cortex shoots his first tree, jump left to land between its stump and another tree to collect it.
+level	7-1	Blast to the Past	Eggipus Dimension
+img	nverted/7-1_1.jpg
+text	Found in the section before the second grind rail sequence.\nAt the end of this section you'll run across some leaves guarded by some plants.\nAfter the second one will be an Arrow Box on your right with a Bounce Box and two Locked Boxes. Spring jump off the Arrow Box going around the Locked Box.
+tip	JaredX7	If you manage to keep Aku Aku invincibility, you can get the gem a lot easier. You can bounce off the arrow box while under the influence of invincibility, the metal crate above will be destroyed, allowing you to obtain the hidden gem with ease.
+level	7-2	Fossil Fueled	Eggipus Dimension
+img	nverted/7-2_1.jpg
+text	Found immediately after the bit where you cross a giant lava river.\nOnce you get to the other side you'll find a Bounce Box and a TNT Box on the right.\nMorph the Flytrap into a Bounce Block, then spring and Boost over the TNT Box to get the Hidden Gem.
+level	7-3	Dino Dash	Eggipus Dimension
+img	nverted/7-3_1.jpg
+text	Found at Checkpoint 3, after the first vine grind but before you encounter the T. Rex.\nJump over the mushrooms and the pit, then walk up to the rib bones you can Spin through.\nWalk left into the log to collect the Gem.
+level	7-3B	Rock Blocked	Eggipus Dimension
+img	nverted/7-3B_1.jpg
+text	Located in Dingodile's main side-scrolling area where he ascends the cliff.\nAt a certain point you'll reach the rightside and bounce up some Arrow Boxes.\nHere, bounce right and over the Tricera Beetle to Spin him into the Nitro Box.\nWalk Dingodile into the cliff-face to get him as close to it as possible. Then, spring as high as you can off the Box on top of the stack to the right, then Glide on the spot, you'll get the Gem hidden under the leaf.
+level	8-1	Out for Launch	Bermugula's Orbit
+img	nverted/8-1_1.jpg
+text	Found at the start of the level.\nJump up the steps into the circular room, then use a Crouching Double Jump at the top of the steps to get behind the large disc-shaped object above.
+level	8-1B	Shipping Error	Bermugula's Orbit
+img	nverted/8-1B_1.jpg
+text	Found just before the final grind rail section.\nWhen you get to the elevator up to it, don't step on it. Stand in the doorway and use a Crouching Double Jump to get up behind it where the Hidden gem is hiding.
+level	8-2	Stowing Away	Bermugula's Orbit
+img	nverted/8-2_1.jpg
+text	After making it to the cockpit and descending down the elevator, turn around and walk towards the camera to find it.
+level	8-3	Crash Landed	Bermugula's Orbit
+img	nverted/8-3_1.jpg
+text	Requires: Blue Gem, from Draggin' On\nFound in the Blue Gem path just after the first riding section.\nAfter you get past an ! Box on a slippery sloped section, you'll land in a normal area. From here, jump towards the camera and jump across the platform with the Starro on it to find another platform with a small box tower on it.
+level	9-1	Food Run	The Sn@xx Dimension
+img	nverted/9-1_1.jpg
+text	Located at the end of the Lani-Loli secion, before the final Checkpoint of the level.\nIt's hidden inside one of the platforms you can phase in and out.
+level	9-2	Rush Hour	The Sn@xx Dimension
+img	nverted/9-2_1.jpg
+text	At the start of the level will be four platforms to cross.\nThe Hidden Gem is inside the fourth one, the one slightly higher than the rest.
+level	9-3B	The Crate Escape	The Sn@xx Dimension
+img	nverted/9-3B_1.jpg
+text	Located during the first side-scrolling section.\nAt the start, ignore the Golden Bumpa Boxes above as you cross right to the Iron Arrow Boxes.\nOn the third one, spring high and then bounce off the ? Box on the left to land on top of the ventilation shaft. From here, jump down and bounce on the top of the Golden Bumpa Boxes: this will let you get close enough to Charge left into a small alcove with the Gem in it.
+level	10-1	Nitro Processing	Cortex Island
+img	nverted/10-1_1.jpg
+text	Located just after Checkpoint 3.\nAt some point you'll encounter some Boxes and a Countdown Box.\nHidden in the left corner will be the Hidden Gem.
+tip	Wizarduss	FYI; the gem in nitro processing is after the 2nd checkpoint, not the 3rd
+level	10-2	Toxic Tunnels	Cortex Island
+img	nverted/10-2_1.jpg
+text	Found at the last quarter of the level.\nAfter a side-scrolling section as you go "upstream" against oncoming mine carts, you'll hit the second-to-last Checkpoint in the level. The Hidden Gem is directly above the Checkpoint, climb up the wheel platforms to get it.
+level	10-3	Cortex Castle	Cortex Island
+img	nverted/10-3_1.jpg
+text	Found at the Checkpoint where you have a view outside the castle.\nThe Hidden Gem is high above the Checkpoint Box.\nUse nearby TNT Boxes to get a Spring Jump up to the gem.
+level	10-3B	Seeing Double	Cortex Island
+img	nverted/10-3B_1.jpg
+text	Found early into the crazy laser-and-mask gauntlet.\nYou'll Glide with Akano, then pick up Kupuna-Wa to safely land on spinning spiked discs.\nAhead will be an ? Box: spring high off of it into a Double Jump to get the Gem.

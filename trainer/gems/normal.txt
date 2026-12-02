@@ -1,0 +1,125 @@
+# Crash 4 - Normal Hidden Gems by FluffyCobra - https://steamcommunity.com/sharedfiles/filedetails/?id=2877002359
+# Generated from the guide page. Text and pictures by FluffyCobra, used with permission.
+guide	Crash 4 - Normal Hidden Gems
+author	FluffyCobra
+url	https://steamcommunity.com/sharedfiles/filedetails/?id=2877002359
+dates	20 Oct, 2022 @ 1:42am / 27 Oct, 2022 @ 11:50pm
+level	1-1	Rude Awakening	N. Sanity Island
+img	normal/1-1_1.jpg
+text	In the third section of the level, in the village of the Natives, jump into the hut from below.
+level	1-2	N.Sanity Peak	N. Sanity Island
+img	normal/1-2_1.jpg
+text	Hidden Gem is in the section where you run away from the Guardian.\nRun along the left wall and you'll find the Gem among some bones.
+level	2-1	A Real Grind	The Hazardous Wastes
+img	normal/2-1_1.jpg
+text	Found at the very end of the level, after the platforming section with Lani-Loli.\nWhen you're at the top, jump to the left to get to a spot with two boxes.\nUse the boxes for a Spring Double Jump to get to the high platform and get the gem.
+level	2-2	Crash Compactor	The Hazardous Wastes
+img	normal/2-2_1.jpg
+text	Found after the grind rail section. Go back to the ledge where the rails end, then pan the camera down with to find a small opening with a Box. You'll have to drop down and Double Jump to land in this spot to hit the Box.\n\nWhen you're back up, go forwards and around the corner.\nUp on the wall behind the Chainsaw Enemy you should see an opening with the Hidden Gem in it (if you didn't hit the ! Box, there'll be a metal wall in the box instead).
+level	2-3	Hit the Road	The Hazardous Wastes
+img	normal/2-3_1.jpg
+img	normal/2-3_2.jpg
+text	Before the checkpoint, after getting Lani-loli, you should see a Nitro Box with an Arrow Box on top, with an opening you can slide through.\n\nUse a Slide Double Jump do get up to the platform, Slide Jump into the Arrow Box and up top you'll see the Hiddem Gem.
+level	2-3B	Truck Stopped	The Hazardous Wastes
+img	normal/2-3B_1.jpg
+text	Found at the end of the outdoor portion when playing as Tawna.\nYou'll see a view of the factory with a moving car. Pan the camera right to spot an area you can jump to.\nJump towards the camera over the spike and you'll spot the Hidden Gem on an elevated platform.
+level	3-1	Booty Calls	Salty Wharf
+img	normal/3-1_1.jpg
+text	Found near the end of the level, after the high platforms.\nDrop down to the bottom, go right and face the camera.\nJump onto the floating platform to find a tiny platform with a treasure chest on it: hit the chest to get the Gem.
+level	3-1B	Thar He Blows!	Salty Wharf
+img	normal/3-1B_1.jpg
+text	Found at the corner next to a TNT Barrel, jump in the crow's nest to find the Gem.
+level	3-2	Hook, Line, and Sinker	Salty Wharf
+img	normal/3-2_1.jpg
+text	Can be found on the second ship.\nAfter the second Checkpoint, get up the Wall Jump slot and stop.\nPan the camera up with you'll see the Gem behind the rail of a background area.
+level	3-3	Jetboard Jetty	Salty Wharf
+img	normal/3-3_1.jpg
+text	Found at the very end of the side-scrolling obstacle course.\nThe final obstacle are two boxes underneath a tower of six Iron Boxes. Jump onto the dock, and Double Jump on top of the Iron Box tower to get the Gem.
+level	4-1	Give It a Spin	Tranquility Falls
+img	normal/4-1_1.jpg
+text	Found after the second Checkpoint. After you jump the TNT Boxes, you'll see a platform to the right in front of a waterfall.\nFrom here, Dark Spin Double Jump as far right as possible to land on a side area with a big stack of boxes and the Hidden Gem.
+level	4-1B	Potion Commotion	Tranquility Falls
+img	normal/4-1B_1.jpg
+text	Found in Tawna's section. After the Wall Jump spot, drop down to a wooden platform. Jump the gap and go around the corner to find the Hidden Gem.
+level	4-2	Draggin' On	Tranquility Falls
+img	normal/4-2_1.jpg
+text	Found at the ledge where you find the first Lion creature. Get inside the spot the creature was in and go left to enter a hidden section. Smash the Locked Boxes then get the Hidden Gem at the very end.
+level	4-3	Off-Balance	Tranquility Falls
+img	normal/4-3_1.jpg
+img	normal/4-3_2.jpg
+text	This gem is found at the End of a Hidden Route.\n\nAfter Checkpoint 6, in a spot where you have to jump over a platform with Nitro Boxes, you'll find a vent() that blows you upwards. Instead of going left, drop down to land in the side-path.\n\nIn this section, head through the opening doorway, and complete the platforming mini-gauntlet to find the Gem just sittin' there.
+level	5-1	Off Beat	Mosquito Marsh
+img	normal/5-1_1.jpg
+text	Found in the second rooftop section after the Bonus Round, between two Juggler enemies on a broken walkway. Deal with them, then jump to the solid section on the left side of the walkway to get the Hidden Gem.
+level	5-2	Home Cookin'	Mosquito Marsh
+img	normal/5-2_1.jpg
+text	From Dino's Diner, make a turn around the counter to get back outside.\nFollow the path here and then Glide off at the end of the walkway to land on a platform with the Hidden Gem.
+level	5-3	Run It Bayou	Mosquito Marsh
+img	normal/5-3_1.jpg
+text	Found close to the Checkpoint where you get Jetboard for the second time.\nInstead of jumping on it, look to the right to spot a large barrel: there's an ! Box hiding behind it that you can Spin.\nNow backtrack to where you landed off the last Rope and pan the camera right.\nYou should see a row of Iron Boxes. At the end of the row is the Hidden Gem.
+level	5-3B	No Dillo Dallying	Mosquito Marsh
+img	normal/5-3B_1.jpg
+text	Found at the start of Dingodile's side-scrolling section.\nGlide Left past the giant barrel to land on some Iron Arrow Boxes.
+level	6-1	Snow Way Out	The 11th Dimension
+img	normal/6-1_1.jpg
+img	normal/6-1_2.jpg
+text	Found in the first section of moving ice platforms, after Checkpoint 4.\nHead to the rightmost row of platforms and keep an eye out on your right for a static ice platform.\n\nJump right to find a stack of boxes. DO NOT SMASH THE BOXES.\n\nPan the camera up and you can spot the Hidden Gem above them.
+level	6-1B	Ship Happens	The 11th Dimension
+img	normal/6-1B_1.jpg
+text	Found at the starting Cortex section, after Checkpoint 2.\nMake your way up using the Iron Arrow Box. Move left to land on a pair of steps with two Boxes on them.\n\nFrom here, Dash left and you'll spot the Hidden Gem on top of some Boxes.
+level	6-2	Stay Frosty	The 11th Dimension
+img	normal/6-2_1.jpg
+text	Found close to the Final Checkpoint, after you get Kupuna-Wa and go through the short platforming section with the falling icicles.\nOn the other side, jump up the steps, turn around to get up to a walkway.\nOn the far end on the walkway, Spring bounce on the Box and Double Jump to land where the Gem is.
+level	6-3	Bears Repeating	The 11th Dimension
+img	normal/6-3_1.jpg
+text	Found in the section with the rotating platforms,\nAt the end you'll encounter the final two platforms with drones on them.\nDrop down where there is a red light to land on a small platform with the Gem on it.
+level	6-3B	Building Bridges	The 11th Dimension
+img	normal/6-3B_1.jpg
+text	Walk towards the camera after the first Wall Jump spot and drop down to find the Gem.
+level	7-1	Blast to the Past	Eggipus Dimension
+img	normal/7-1_1.jpg
+text	Found during the second grind vines section.\nAfter going around the first bend, there is a spot where you have to jump left to a Box.\nJump back to the right to land behind the tree log.
+level	7-2	Fossil Fueled	Eggipus Dimension
+img	normal/7-2_1.jpg
+text	Found in the Cortex jungle section.\nAfter turning the first enemy into a Block and jumping over the fog, go down into the fog to find the Gem
+level	7-3	Dino Dash	Eggipus Dimension
+img	normal/7-3_1.jpg
+text	Found at the lava section, after the second T. Rex chase.\nAt the Checkpoint, pan the camera right and you should see on the far right the Gem sticking out from the background.\n\nHead past the Aku Aku Box, drop down the ledge, then walk right into the screen.
+level	7-3B	Rock Blocked	Eggipus Dimension
+img	normal/7-3B_1.jpg
+text	Located in the first side-scrolling section.\nAt some point you'll land on a platform with three TNT Boxes. Jump over them and Glide towards the camera to a tree stump, and Glide again to get to a safe area with the Hidden Gem.
+level	8-1	Out for Launch	Bermugula's Orbit
+img	normal/8-1_1.jpg
+text	Found behind one of the pipes at the top of the elevator and before the first Wall Running section.
+level	8-1B	Shipping Error	Bermugula's Orbit
+img	normal/8-1B_1.jpg
+text	Found during Cortex's section. After a drop with some Wumpa Fruit, walk forwards off the ledge to land on a lower balcony with the Gem on it.
+level	8-2	Stowing Away	Bermugula's Orbit
+img	normal/8-2_1.jpg
+text	Later on in the level you'll find a second side-scrolling vent() and flip gravity to fall upwards through a long shaft. Walk right to fall down a second hidden shaft.\nWalk right and Spin to hit an ! Box, which moves a block out of your way. Walk left as far as you can to find the Gem.
+level	8-3	Crash Landed	Bermugula's Orbit
+img	normal/8-3_1.jpg
+img	normal/8-3_2.jpg
+text	At a certain point in the level you'll go through a side-scrolling section after the Bonus Round with Ika-Ika, and lose him as you enter a tunnel section.\nAfter the Checkpoint you'll get Ika-Ika again.\n\nReturn to the edge of the pit and flip gravity to fall upwards through a hole and into an upper tunnel.\n\nWalk forwards a bit and then flip gravity back to land where the Hidden Gem is.
+level	9-1	Food Run	The Sn@xx Dimension
+img	normal/9-1_1.jpg
+text	Found at the first 'car jumping' platform section.\nThe Gem is found to the left of this area.
+level	9-2	Rush Hour	The Sn@xx Dimension
+img	normal/9-2_1.jpg
+text	Found at the end of Dingodile's section.\nAfter his final side-scrolling traffic jump section, you'll land on a platform leading into the end elevator.\nContinue right across the traffic roofs a bit more and then Glide into an alleyway.\nGet to the end, and get onto a platform with the Hidden Gem on it.
+level	9-3B	The Crate Escape	The Sn@xx Dimension
+img	normal/9-3B_1.jpg
+text	Found in the crossing luggage trolleys section.\nContinue down until you get to the platform with the Iron Arrow Box: high jump and fire the Blaster towards the camera to hit an ! Box.\nBacktrack a bit to find a new Iron Arrow Box, which will spring you up to the Hidden Gem.
+level	10-1	Nitro Processing	Cortex Island
+img	normal/10-1_1.jpg
+text	At some point you'll come across a pair of giant rotating cogs, with the upper one lit in red.\nGet to the top of the cog using Ika-Ika to get the Gem.
+level	10-2	Toxic Tunnels	Cortex Island
+img	normal/10-2_1.jpg
+text	Found at the end of the Colored Gem gauntlet.
+level	10-3	Cortex Castle	Cortex Island
+img	normal/10-3_1.jpg
+text	Found near the second Checkpoint inside the laser gauntlet at the end.\nAfter you hit the checkpoint, stand on the left side of the platform and wait for the moving lasers to come back and jump on top of the laser emitter.\nUse the TNT Box to get up higher and find the Gem.
+level	10-3B	Seeing Double	Cortex Island
+img	normal/10-3B_1.jpg
+img	normal/10-3B_2.jpg
+text	Found in the starting Cortex section.\nAt some point you'll use an ! Box to move a platform in to block a laser wall for you.\nInstead of doing that, use the Iron Arrow Box below to get on top of the platform.\nFrom here, jump into the open window. You'll find the Hidden Gem at another open window.\nYou can then jump out on the other side of the laser wall.
