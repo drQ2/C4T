@@ -1,0 +1,12 @@
+* text=auto
+*.sh text eol=lf
+*.lua text eol=lf
+*.md text eol=lf
+*.ps1 text eol=crlf
+*.ini text eol=crlf
+# install.sh adds the CRs to Game.ini itself, so it is stored and checked out with LF
+skip-intro/Game.ini text eol=lf
+*.cpp text eol=crlf
+# Hidden-gem guide data (FluffyCobra, used with permission): keep exactly as generated
+trainer/gems/*.txt -text
+*.jpg binary

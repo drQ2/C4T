@@ -1,0 +1,30 @@
+# Whitelist: only the published project. Everything else in this folder (dev log, saved guide pages, backups,
+# builds, dev tools, other projects) stays local.
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/LICENSE
+!/CHANGELOG.md
+!/VERSION
+!/docs/
+!/src/
+/src/*
+!/src/C4Access/
+/src/C4Access/*
+!/src/C4Access/enabled.txt
+!/src/C4Access/Scripts/
+!/trainer/
+/trainer/*
+!/trainer/C4Trainer.cpp
+!/trainer/build.ps1
+!/trainer/gems/
+!/skip-intro/
+/skip-intro/*
+!/skip-intro/Game.ini
+!/skip-intro/install.ps1
+!/skip-intro/install.sh
+!/skip-intro/README.md
+!/tools/
+/tools/*
+!/tools/package.ps1
