@@ -8,12 +8,29 @@ here="$(cd "$(dirname "$0")" && pwd)"
 steam="$HOME/.local/share/Steam"
 # Game folder: whichever Steam library has it
 game=""
-for lib in "$steam" $(grep -o '"path"[[:space:]]*"[^"]*"' "$steam/steamapps/libraryfolders.vdf" | cut -d'"' -f4); do
-    [ -d "$lib/steamapps/common/Crash Bandicoot 4/Lava" ] && game="$lib/steamapps/common/Crash Bandicoot 4" && break
+libs=("$steam")
+if [ -f "$steam/steamapps/libraryfolders.vdf" ]; then
+    while IFS= read -r lib; do
+        if [ -n "$lib" ]; then libs+=("$lib"); fi
+    done < <(grep -o '"path"[[:space:]]*"[^"]*"' "$steam/steamapps/libraryfolders.vdf" | cut -d'"' -f4)
+fi
+for lib in "${libs[@]}"; do
+    if [ -d "$lib/steamapps/common/Crash Bandicoot 4/Lava" ]; then
+        game="$lib/steamapps/common/Crash Bandicoot 4"
+        break
+    fi
 done
 [ -n "$game" ] || { echo "Crash Bandicoot 4 not found"; exit 1; }
-# Prefix: the one Steam actually uses has the newest user.reg
-prefix=$(ls -t "$steam"/steamapps/compatdata/1378990/pfx/user.reg /run/media/*/*/steamapps/compatdata/1378990/pfx/user.reg 2>/dev/null | head -1 | xargs -r dirname)
+# Prefix: the one Steam actually uses has the newest user.reg (internal drive or an SD card under /run/media)
+prefix=""
+newest=""
+for root in "$steam" /run/media/*/*; do
+    reg="$root/steamapps/compatdata/1378990/pfx/user.reg"
+    if [ -f "$reg" ] && { [ -z "$newest" ] || [ "$reg" -nt "$newest" ]; }; then
+        newest="$reg"
+        prefix="$(dirname "$reg")"
+    fi
+done
 [ -n "$prefix" ] || { echo "Proton prefix for 1378990 not found (run the game once first)"; exit 1; }
 if pgrep -f 'Win64/[C]rashBandicoot4' >/dev/null; then echo "Close Crash Bandicoot 4 first."; exit 1; fi
 movies="$game/Lava/Content/Movies"

@@ -17,4 +17,5 @@ ROG Xbox Ally (Bazzite, Proton), through a full playthrough.
 - Hidden gems page in the trainer: every level's hidden gem (normal and N.Verted) with pictures, from
   FluffyCobra's Steam guides; opens on the level being played.
 - License: CC BY-NC-SA 4.0 (non-commercial; changes must use the same license).
-- Skip Intro: separate installer (Windows and Linux) that removes the startup logo movies.
+- Skip Intro: separate installer (Windows and Linux) that removes the startup logo movies. On Linux it finds
+  the game library (including paths with spaces) and the Proton prefix on the internal drive or an SD card.

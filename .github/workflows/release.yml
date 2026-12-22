@@ -1,0 +1,156 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    name: Build and package (Windows)
+    runs-on: windows-latest
+    outputs:
+      version: ${{ steps.version.outputs.version }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check VERSION and tag
+        id: version
+        shell: pwsh
+        run: |
+          $version = (Get-Content -Raw -LiteralPath VERSION).Trim()
+          if ($version -notmatch '^\d+\.\d+\.\d+$') {
+            throw "VERSION must be X.Y.Z, got: $version"
+          }
+          $tag = "v$version"
+          if ($env:GITHUB_REF_TYPE -eq 'tag' -and $env:GITHUB_REF_NAME -ne $tag) {
+            throw "Tag $env:GITHUB_REF_NAME does not match VERSION ($tag)."
+          }
+          "version=$version" >> $env:GITHUB_OUTPUT
+
+      - name: Build C4Trainer.exe
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File trainer\build.ps1
+
+      - name: Package Windows release
+        shell: powershell
+        run: powershell -NoProfile -ExecutionPolicy Bypass -File tools\package.ps1 -NoBuild
+
+      - name: Upload trainer for the Linux package
+        uses: actions/upload-artifact@v4
+        with:
+          name: trainer-exe
+          path: trainer/bin/C4Trainer.exe
+          if-no-files-found: error
+
+      - name: Upload Windows release files
+        uses: actions/upload-artifact@v4
+        with:
+          name: windows-release
+          path: dist/*
+          if-no-files-found: error
+
+  linux:
+    name: Package (Linux)
+    needs: windows
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download C4Trainer.exe
+        uses: actions/download-artifact@v4
+        with:
+          name: trainer-exe
+          path: trainer/bin
+
+      - name: Package Linux release
+        run: bash tools/package.sh
+
+      - name: Upload Linux release files
+        uses: actions/upload-artifact@v4
+        with:
+          name: linux-release
+          path: dist/*
+          if-no-files-found: error
+
+  publish:
+    name: Publish GitHub release
+    if: github.event_name == 'push'
+    needs: [windows, linux]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download release files
+        uses: actions/download-artifact@v4
+        with:
+          pattern: "*-release"
+          merge-multiple: true
+          path: dist
+
+      - name: Check files and write checksums
+        env:
+          VERSION: ${{ needs.windows.outputs.version }}
+        run: |
+          set -euo pipefail
+          for name in \
+            "C4Access-${VERSION}-windows.zip" \
+            "C4Access-${VERSION}-linux.tar.gz" \
+            "C4SkipIntro-${VERSION}-windows.zip" \
+            "C4SkipIntro-${VERSION}-linux.tar.gz"
+          do
+            test -f "dist/$name" || { echo "Missing release file: $name" >&2; exit 1; }
+          done
+          (cd dist && sha256sum C4Access-* C4SkipIntro-* > SHA256SUMS.txt)
+          ls -l dist
+
+      - name: Write release notes
+        env:
+          VERSION: ${{ needs.windows.outputs.version }}
+        run: |
+          set -euo pipefail
+          {
+            echo "# C4Access ${VERSION}"
+            echo
+            awk -v ver="${VERSION}" '
+              $0 ~ "^## " ver "($|[[:space:]])" { found = 1; next }
+              found && /^## / { exit }
+              found { if ($0 == "" && !body) next; body = 1; print }
+            ' CHANGELOG.MD
+            echo
+            echo "## Downloads"
+            echo
+            echo "| File | Platform |"
+            echo "|---|---|"
+            echo "| C4Access-${VERSION}-windows.zip | Windows 10/11 |"
+            echo "| C4Access-${VERSION}-linux.tar.gz | Steam Deck / Bazzite / SteamOS (Proton) |"
+            echo "| C4SkipIntro-${VERSION}-windows.zip | Windows |"
+            echo "| C4SkipIntro-${VERSION}-linux.tar.gz | Steam Deck / Bazzite / SteamOS (Proton) |"
+            echo
+            echo "The trainer is a Windows program; on Linux it runs inside the game's Proton prefix. Installation steps are in the README inside each archive."
+          } > release-notes.md
+          cat release-notes.md
+
+      - name: Create or update the release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          VERSION: ${{ needs.windows.outputs.version }}
+        run: |
+          set -euo pipefail
+          tag="${{ github.ref_name }}"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            gh release upload "$tag" dist/* --clobber
+          else
+            if gh api "repos/${GITHUB_REPOSITORY}/git/ref/tags/${tag}" >/dev/null 2>&1; then
+              gh release create "$tag" dist/* --title "C4Access ${VERSION}" --notes-file release-notes.md
+            else
+              gh release create "$tag" dist/* --target "${GITHUB_SHA}" --title "C4Access ${VERSION}" --notes-file release-notes.md
+            fi
+          fi

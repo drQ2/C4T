@@ -6,6 +6,19 @@ is on one screen and the button hints follow the input you use.
 
 It also includes **Skip Intro**, a small separate mod that removes the four logo movies at startup.
 
+## Download
+
+Download the release for your platform from [GitHub Releases](https://github.com/drQ2/C4T/releases/latest):
+
+| File | Platform |
+|---|---|
+| `C4Access-<version>-windows.zip` | Windows 10/11 |
+| `C4Access-<version>-linux.tar.gz` | Steam Deck / Bazzite / SteamOS (Proton) |
+| `C4SkipIntro-<version>-windows.zip` | Windows |
+| `C4SkipIntro-<version>-linux.tar.gz` | Steam Deck / Bazzite / SteamOS (Proton) |
+
+The trainer is the same Windows program on both platforms; on Linux it runs inside the game's Proton prefix.
+
 ## What it does
 
 The trainer (`C4Trainer.exe`) is the control panel. The mod (`C4Access`) runs inside the game and does the work.
@@ -52,7 +65,7 @@ those options on a copy of your save.
 2. **Crash 4 config for UE4SS** (required, or the game crashes about 45 s after launch): from the same release, take
    `zCustomGameConfigs.zip`, open its `Crash Bandicoot 4` folder and copy `VTableLayout.ini` and `UE4SS-settings.ini`
    into `Lava\Binaries\Win64\ue4ss\`.
-3. **C4Access:** extract this mod's zip into the game folder (`Crash Bandicoot 4\`), so that
+3. **C4Access:** extract `C4Access-<version>-windows.zip` into the game folder (`Crash Bandicoot 4\`), so that
    `Lava\Binaries\Win64\ue4ss\Mods\C4Access\enabled.txt` exists.
 4. **Trainer:** the `C4Trainer` folder can live anywhere; keep `C4Trainer_gems` next to `C4Trainer.exe` (without it
    the trainer still works, just without the Hidden gems page). Start the game, then the trainer. It finds the game and the mod
@@ -60,13 +73,14 @@ those options on a copy of your save.
 
 ## Install (Steam Deck / Bazzite / SteamOS)
 
-See [docs/STEAM_DECK.md](docs/STEAM_DECK.md): the same files, plus one Proton setting so UE4SS loads, and how to
-start the trainer next to the game from Game Mode.
+See [docs/STEAM_DECK.md](docs/STEAM_DECK.md): `C4Access-<version>-linux.tar.gz` has the same files, plus one Proton
+setting so UE4SS loads, and how to start the trainer next to the game from Game Mode.
 
 ## Skip Intro
 
 Removes the Activision, Toys for Bob, HSL and Unreal logos at startup (the game reaches the title screen about
-30 s sooner). It doesn't need UE4SS or the trainer. See [skip-intro/README.md](skip-intro/README.md).
+30 s sooner). It doesn't need UE4SS or the trainer. Download `C4SkipIntro-<version>-windows.zip` or
+`C4SkipIntro-<version>-linux.tar.gz`; see [skip-intro/README.md](skip-intro/README.md).
 
 ## Uninstall
 
@@ -90,7 +104,9 @@ Removes the Activision, Toys for Bob, HSL and Unreal logos at startup (the game 
 - **Trainer:** one C++ file, Win32 + GDI+. Needs Visual Studio 2022 with the C++ desktop workload:
   `powershell -ExecutionPolicy Bypass -File trainer\build.ps1` builds `trainer\bin\C4Trainer.exe` (static CRT, so it
   also runs under Proton without extra installs).
-- **Release zips:** `powershell -ExecutionPolicy Bypass -File tools\package.ps1` puts them in `dist\`.
+- **Release files:** `powershell -ExecutionPolicy Bypass -File tools\package.ps1` puts the Windows zips in `dist\`.
+  On Linux, `bash tools/package.sh` turns the same `C4Trainer.exe` into the `.tar.gz` releases. Pushing a
+  `v<version>` tag makes GitHub Actions build and attach all of them; see [docs/RELEASING.md](docs/RELEASING.md).
 
 How the trainer and mod talk: the trainer writes `trainer_state.json` (settings plus a heartbeat) and
 `commands.txt` (one-off actions) into the mod's folder; the mod writes `status.txt`. No network, no injection: the

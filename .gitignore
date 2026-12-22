@@ -7,6 +7,9 @@
 !/LICENSE
 !/CHANGELOG.md
 !/VERSION
+!/.github/
+!/.github/workflows/
+!/.github/workflows/release.yml
 !/docs/
 !/src/
 /src/*
@@ -28,3 +31,4 @@
 !/tools/
 /tools/*
 !/tools/package.ps1
+!/tools/package.sh

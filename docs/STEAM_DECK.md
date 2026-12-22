@@ -4,14 +4,22 @@ Tested on a ROG Xbox Ally running Bazzite (Steam Game Mode, Proton). A Steam Dec
 
 ## 1. Copy the files
 
-Find the game folder: in Desktop Mode, Steam → Crash Bandicoot 4 → Manage → Browse local files. Then, as on
-Windows:
+Find the game folder: in Desktop Mode, Steam → Crash Bandicoot 4 → Manage → Browse local files. Download
+`C4Access-<version>-linux.tar.gz` from [Releases](https://github.com/drQ2/C4T/releases/latest) and extract it into
+the game folder, for example:
+
+```bash
+tar -xzf ~/Downloads/C4Access-1.0.0-linux.tar.gz -C "/path/to/Crash Bandicoot 4"
+```
+
+The archive adds `Lava/` and `C4Trainer/`. Then, as on Windows:
 
 1. UE4SS v4.0.0 into `Lava/Binaries/Win64/` (`dwmapi.dll` + `ue4ss/`).
 2. From UE4SS's `zCustomGameConfigs.zip` → `Crash Bandicoot 4`: `VTableLayout.ini` and `UE4SS-settings.ini` into
    `Lava/Binaries/Win64/ue4ss/`.
-3. This mod's zip into the game folder (`Lava/Binaries/Win64/ue4ss/Mods/C4Access/`).
-4. The `C4Trainer` folder anywhere you like, for example `~/Desktop/Cheats/` (keep `C4Trainer_gems` next to the exe).
+3. The archive's `Lava/Binaries/Win64/ue4ss/Mods/C4Access/` is the mod.
+4. The `C4Trainer` folder can live anywhere you like, for example `~/Desktop/Cheats/` (keep `C4Trainer_gems`
+   next to the exe).
 
 ## 2. Make Proton load UE4SS
 
@@ -55,5 +63,6 @@ and the trainer with the Steam button.
 
 ## Skip Intro on Linux
 
-`bash skip-intro/install.sh` (game closed). It finds the game library and the Proton prefix by itself; `--uninstall`
-puts everything back.
+Extract `C4SkipIntro-<version>-linux.tar.gz` and run `bash C4SkipIntro/install.sh` (game closed). It finds the
+game library and the Proton prefix by itself; `--uninstall` puts everything back. From a source checkout, run
+`bash skip-intro/install.sh` instead.

@@ -6,10 +6,15 @@ It is separate from C4Access and the trainer, and doesn't need UE4SS.
 
 ## Install
 
+The release for your platform contains the installer: `C4SkipIntro-<version>-windows.zip` or
+`C4SkipIntro-<version>-linux.tar.gz`. Extract it, then run:
+
 | Where | Command |
 |---|---|
-| Windows | `powershell -ExecutionPolicy Bypass -File install.ps1` |
-| Steam Deck / Bazzite / SteamOS | `bash install.sh` |
+| Windows | `powershell -ExecutionPolicy Bypass -File C4SkipIntro\install.ps1` |
+| Steam Deck / Bazzite / SteamOS | `bash C4SkipIntro/install.sh` |
+
+From a source checkout the scripts are in `skip-intro/` (`bash skip-intro/install.sh` on Linux).
 
 To remove it, run the same command with `-Uninstall` on Windows or `--uninstall` on Linux.
 
